@@ -13,7 +13,7 @@ An end-to-end data warehouse and data transformation pipeline built in **Python*
 ---
 
 ## Project Structure
-
+```text
 python-data-warehouse-project/
 ├── data/
 │   ├── bronze/          # Raw CSV source files
