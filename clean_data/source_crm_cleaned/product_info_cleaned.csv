@@ -1,0 +1,398 @@
+product_id,product_name,product_cost,product_line,product_start_date,product_end_date,category_id,product_key
+210,HL Road Frame - Black- 58,0.0,Road ,2003-07-01,,CO-RF,FR-R92B-58
+211,HL Road Frame - Red- 58,0.0,Road ,2003-07-01,,CO-RF,FR-R92R-58
+212,Sport-100 Helmet- Red,12.0,OtherSales ,2011-07-01,2007-12-28,AC-HE,HL-U509-R
+213,Sport-100 Helmet- Red,14.0,OtherSales ,2012-07-01,2008-12-27,AC-HE,HL-U509-R
+214,Sport-100 Helmet- Red,13.0,OtherSales ,2013-07-01,,AC-HE,HL-U509-R
+215,Sport-100 Helmet- Black,12.0,OtherSales ,2011-07-01,2007-12-28,AC-HE,HL-U509
+216,Sport-100 Helmet- Black,14.0,OtherSales ,2012-07-01,2008-12-27,AC-HE,HL-U509
+217,Sport-100 Helmet- Black,13.0,OtherSales ,2013-07-01,,AC-HE,HL-U509
+218,Mountain Bike Socks- M,3.0,Mountain ,2011-07-01,2007-12-28,CL-SO,SO-B909-M
+219,Mountain Bike Socks- L,3.0,Mountain ,2011-07-01,2007-12-28,CL-SO,SO-B909-L
+220,Sport-100 Helmet- Blue,12.0,OtherSales ,2011-07-01,2007-12-28,AC-HE,HL-U509-B
+221,Sport-100 Helmet- Blue,14.0,OtherSales ,2012-07-01,2008-12-27,AC-HE,HL-U509-B
+222,Sport-100 Helmet- Blue,13.0,OtherSales ,2013-07-01,,AC-HE,HL-U509-B
+223,AWC Logo Cap,6.0,OtherSales ,2011-07-01,2007-12-28,CL-CA,CA-1098
+224,AWC Logo Cap,5.0,OtherSales ,2012-07-01,2008-12-27,CL-CA,CA-1098
+225,AWC Logo Cap,7.0,OtherSales ,2013-07-01,,CL-CA,CA-1098
+226,Long-Sleeve Logo Jersey- S,32.0,OtherSales ,2011-07-01,2007-12-28,CL-JE,LJ-0192-S
+227,Long-Sleeve Logo Jersey- S,29.0,OtherSales ,2012-07-01,2008-12-27,CL-JE,LJ-0192-S
+228,Long-Sleeve Logo Jersey- S,38.0,OtherSales ,2013-07-01,,CL-JE,LJ-0192-S
+229,Long-Sleeve Logo Jersey- M,32.0,OtherSales ,2011-07-01,2007-12-28,CL-JE,LJ-0192-M
+230,Long-Sleeve Logo Jersey- M,29.0,OtherSales ,2012-07-01,2008-12-27,CL-JE,LJ-0192-M
+231,Long-Sleeve Logo Jersey- M,38.0,OtherSales ,2013-07-01,,CL-JE,LJ-0192-M
+232,Long-Sleeve Logo Jersey- L,32.0,OtherSales ,2011-07-01,2007-12-28,CL-JE,LJ-0192-L
+233,Long-Sleeve Logo Jersey- L,29.0,OtherSales ,2012-07-01,2008-12-27,CL-JE,LJ-0192-L
+234,Long-Sleeve Logo Jersey- L,38.0,OtherSales ,2013-07-01,,CL-JE,LJ-0192-L
+235,Long-Sleeve Logo Jersey- XL,32.0,OtherSales ,2011-07-01,2007-12-28,CL-JE,LJ-0192-X
+236,Long-Sleeve Logo Jersey- XL,29.0,OtherSales ,2012-07-01,2008-12-27,CL-JE,LJ-0192-X
+237,Long-Sleeve Logo Jersey- XL,38.0,OtherSales ,2013-07-01,,CL-JE,LJ-0192-X
+238,HL Road Frame - Red- 62,748.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R92R-62
+239,HL Road Frame - Red- 62,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92R-62
+240,HL Road Frame - Red- 62,869.0,Road ,2013-07-01,,CO-RF,FR-R92R-62
+241,HL Road Frame - Red- 44,748.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R92R-44
+242,HL Road Frame - Red- 44,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92R-44
+243,HL Road Frame - Red- 44,869.0,Road ,2013-07-01,,CO-RF,FR-R92R-44
+244,HL Road Frame - Red- 48,748.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R92R-48
+245,HL Road Frame - Red- 48,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92R-48
+246,HL Road Frame - Red- 48,869.0,Road ,2013-07-01,,CO-RF,FR-R92R-48
+247,HL Road Frame - Red- 52,748.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R92R-52
+248,HL Road Frame - Red- 52,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92R-52
+249,HL Road Frame - Red- 52,869.0,Road ,2013-07-01,,CO-RF,FR-R92R-52
+250,HL Road Frame - Red- 56,748.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R92R-56
+251,HL Road Frame - Red- 56,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92R-56
+252,HL Road Frame - Red- 56,869.0,Road ,2013-07-01,,CO-RF,FR-R92R-56
+253,LL Road Frame - Black- 58,176.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38B-58
+254,LL Road Frame - Black- 58,170.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38B-58
+255,LL Road Frame - Black- 58,205.0,Road ,2013-07-01,,CO-RF,FR-R38B-58
+256,LL Road Frame - Black- 60,176.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38B-60
+257,LL Road Frame - Black- 60,170.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38B-60
+258,LL Road Frame - Black- 60,205.0,Road ,2013-07-01,,CO-RF,FR-R38B-60
+259,LL Road Frame - Black- 62,176.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38B-62
+260,LL Road Frame - Black- 62,170.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38B-62
+261,LL Road Frame - Black- 62,205.0,Road ,2013-07-01,,CO-RF,FR-R38B-62
+262,LL Road Frame - Red- 44,181.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38R-44
+263,LL Road Frame - Red- 44,187.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38R-44
+264,LL Road Frame - Red- 48,181.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38R-48
+265,LL Road Frame - Red- 48,187.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38R-48
+266,LL Road Frame - Red- 52,181.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38R-52
+267,LL Road Frame - Red- 52,187.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38R-52
+268,LL Road Frame - Red- 58,181.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38R-58
+269,LL Road Frame - Red- 58,187.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38R-58
+270,LL Road Frame - Red- 60,181.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38R-60
+271,LL Road Frame - Red- 60,187.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38R-60
+272,LL Road Frame - Red- 62,181.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38R-62
+273,LL Road Frame - Red- 62,187.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38R-62
+274,ML Road Frame - Red- 44,352.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R72R-44
+275,ML Road Frame - Red- 48,352.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R72R-48
+276,ML Road Frame - Red- 52,352.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R72R-52
+277,ML Road Frame - Red- 58,352.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R72R-58
+278,ML Road Frame - Red- 60,352.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R72R-60
+279,LL Road Frame - Black- 44,176.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38B-44
+280,LL Road Frame - Black- 44,170.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38B-44
+281,LL Road Frame - Black- 44,205.0,Road ,2013-07-01,,CO-RF,FR-R38B-44
+282,LL Road Frame - Black- 48,176.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38B-48
+283,LL Road Frame - Black- 48,170.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38B-48
+284,LL Road Frame - Black- 48,205.0,Road ,2013-07-01,,CO-RF,FR-R38B-48
+285,LL Road Frame - Black- 52,176.0,Road ,2011-07-01,2007-12-28,CO-RF,FR-R38B-52
+286,LL Road Frame - Black- 52,170.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R38B-52
+287,LL Road Frame - Black- 52,205.0,Road ,2013-07-01,,CO-RF,FR-R38B-52
+288,HL Mountain Frame - Silver- 42,624.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94S-42
+289,HL Mountain Frame - Silver- 42,661.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M94S-42
+290,HL Mountain Frame - Silver- 42,747.0,Mountain ,2013-07-01,,CO-MF,FR-M94S-42
+291,HL Mountain Frame - Silver- 44,707.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94S-44
+292,HL Mountain Frame - Silver- 48,707.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94S-52
+293,HL Mountain Frame - Silver- 46,624.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94S-46
+294,HL Mountain Frame - Silver- 46,661.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M94S-46
+295,HL Mountain Frame - Silver- 46,747.0,Mountain ,2013-07-01,,CO-MF,FR-M94S-46
+296,HL Mountain Frame - Black- 42,617.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94B-42
+297,HL Mountain Frame - Black- 42,654.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M94B-42
+298,HL Mountain Frame - Black- 42,739.0,Mountain ,2013-07-01,,CO-MF,FR-M94B-42
+299,HL Mountain Frame - Black- 44,699.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94B-44
+300,HL Mountain Frame - Black- 48,699.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94B-48
+301,HL Mountain Frame - Black- 46,617.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94B-46
+302,HL Mountain Frame - Black- 46,654.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M94B-46
+303,HL Mountain Frame - Black- 46,739.0,Mountain ,2013-07-01,,CO-MF,FR-M94B-46
+304,HL Mountain Frame - Black- 38,617.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94B-38
+305,HL Mountain Frame - Black- 38,654.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M94B-38
+306,HL Mountain Frame - Black- 38,739.0,Mountain ,2013-07-01,,CO-MF,FR-M94B-38
+307,HL Mountain Frame - Silver- 38,624.0,Mountain ,2011-07-01,2007-12-28,CO-MF,FR-M94S-38
+308,HL Mountain Frame - Silver- 38,661.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M94S-38
+309,HL Mountain Frame - Silver- 38,747.0,Mountain ,2013-07-01,,CO-MF,FR-M94S-38
+310,Road-150 Red- 62,2171.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R93R-62
+311,Road-150 Red- 44,2171.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R93R-44
+312,Road-150 Red- 48,2171.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R93R-48
+313,Road-150 Red- 52,2171.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R93R-52
+314,Road-150 Red- 56,2171.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R93R-56
+315,Road-450 Red- 58,885.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R68R-58
+316,Road-450 Red- 60,885.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R68R-60
+317,Road-450 Red- 44,885.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R68R-44
+318,Road-450 Red- 48,885.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R68R-48
+319,Road-450 Red- 52,885.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R68R-52
+320,Road-650 Red- 58,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50R-58
+321,Road-650 Red- 58,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50R-58
+322,Road-650 Red- 60,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50R-60
+323,Road-650 Red- 60,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50R-60
+324,Road-650 Red- 62,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50R-62
+325,Road-650 Red- 62,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50R-62
+326,Road-650 Red- 44,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50R-44
+327,Road-650 Red- 44,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50R-44
+328,Road-650 Red- 48,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50R-48
+329,Road-650 Red- 48,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50R-48
+330,Road-650 Red- 52,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50R-52
+331,Road-650 Red- 52,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50R-52
+332,Road-650 Black- 58,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50B-58
+333,Road-650 Black- 58,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50B-58
+334,Road-650 Black- 60,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50B-60
+335,Road-650 Black- 60,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50B-60
+336,Road-650 Black- 62,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50B-62
+337,Road-650 Black- 62,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50B-62
+338,Road-650 Black- 44,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50B-44
+339,Road-650 Black- 44,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50B-44
+340,Road-650 Black- 48,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50B-48
+341,Road-650 Black- 48,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50B-48
+342,Road-650 Black- 52,413.0,Road ,2011-07-01,2007-12-28,BI-RB,BK-R50B-52
+343,Road-650 Black- 52,487.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R50B-52
+344,Mountain-100 Silver- 38,1912.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82S-38
+345,Mountain-100 Silver- 42,1912.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82S-42
+346,Mountain-100 Silver- 44,1912.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82S-44
+347,Mountain-100 Silver- 48,1912.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82S-48
+348,Mountain-100 Black- 38,1898.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82B-38
+349,Mountain-100 Black- 42,1898.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82B-42
+350,Mountain-100 Black- 44,1898.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82B-44
+351,Mountain-100 Black- 48,1898.0,Mountain ,2011-07-01,2007-12-28,BI-MB,BK-M82B-48
+352,Mountain-200 Silver- 38,1118.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M68S-38
+353,Mountain-200 Silver- 38,1266.0,Mountain ,2013-07-01,,BI-MB,BK-M68S-38
+354,Mountain-200 Silver- 42,1118.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M68S-42
+355,Mountain-200 Silver- 42,1266.0,Mountain ,2013-07-01,,BI-MB,BK-M68S-42
+356,Mountain-200 Silver- 46,1118.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M68S-46
+357,Mountain-200 Silver- 46,1266.0,Mountain ,2013-07-01,,BI-MB,BK-M68S-46
+358,Mountain-200 Black- 38,1106.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M68B-38
+359,Mountain-200 Black- 38,1252.0,Mountain ,2013-07-01,,BI-MB,BK-M68B-38
+360,Mountain-200 Black- 42,1106.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M68B-42
+361,Mountain-200 Black- 42,1252.0,Mountain ,2013-07-01,,BI-MB,BK-M68B-42
+362,Mountain-200 Black- 46,1106.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M68B-46
+363,Mountain-200 Black- 46,1252.0,Mountain ,2013-07-01,,BI-MB,BK-M68B-46
+364,Mountain-300 Black- 38,598.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M47B-38
+365,Mountain-300 Black- 40,598.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M47B-40
+366,Mountain-300 Black- 44,598.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M47B-44
+367,Mountain-300 Black- 48,598.0,Mountain ,2012-07-01,2008-12-27,BI-MB,BK-M47B-48
+368,Road-250 Red- 44,1519.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89R-44
+369,Road-250 Red- 48,1519.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89R-48
+370,Road-250 Red- 52,1519.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89R-52
+371,Road-250 Red- 58,1321.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89R-58
+372,Road-250 Red- 58,1555.0,Road ,2013-07-01,,BI-RB,BK-R89R-58
+373,Road-250 Black- 44,1321.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89B-44
+374,Road-250 Black- 44,1555.0,Road ,2013-07-01,,BI-RB,BK-R89B-44
+375,Road-250 Black- 48,1321.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89B-48
+376,Road-250 Black- 48,1555.0,Road ,2013-07-01,,BI-RB,BK-R89B-48
+377,Road-250 Black- 52,1321.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89B-52
+378,Road-250 Black- 52,1555.0,Road ,2013-07-01,,BI-RB,BK-R89B-52
+379,Road-250 Black- 58,1321.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R89B-58
+380,Road-250 Black- 58,1555.0,Road ,2013-07-01,,BI-RB,BK-R89B-58
+381,Road-550-W Yellow- 38,606.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R64Y-38
+382,Road-550-W Yellow- 38,713.0,Road ,2013-07-01,,BI-RB,BK-R64Y-38
+383,Road-550-W Yellow- 40,606.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R64Y-40
+384,Road-550-W Yellow- 40,713.0,Road ,2013-07-01,,BI-RB,BK-R64Y-40
+385,Road-550-W Yellow- 42,606.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R64Y-42
+386,Road-550-W Yellow- 42,713.0,Road ,2013-07-01,,BI-RB,BK-R64Y-42
+387,Road-550-W Yellow- 44,606.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R64Y-44
+388,Road-550-W Yellow- 44,713.0,Road ,2013-07-01,,BI-RB,BK-R64Y-44
+389,Road-550-W Yellow- 48,606.0,Road ,2012-07-01,2008-12-27,BI-RB,BK-R64Y-48
+390,Road-550-W Yellow- 48,713.0,Road ,2013-07-01,,BI-RB,BK-R64Y-48
+391,LL Fork,66.0,N/A,2012-07-01,2008-12-27,CO-FO,FK-1639
+392,ML Fork,78.0,N/A,2012-07-01,2008-12-27,CO-FO,FK-5136
+393,HL Fork,102.0,N/A,2012-07-01,2008-12-27,CO-FO,FK-9939
+394,LL Headset,15.0,N/A,2012-07-01,2008-12-27,CO-HS,HS-0296
+395,ML Headset,45.0,N/A,2012-07-01,2008-12-27,CO-HS,HS-2451
+396,HL Headset,55.0,N/A,2012-07-01,2008-12-27,CO-HS,HS-3479
+397,LL Mountain Handlebars,18.0,Mountain ,2012-07-01,2008-12-27,CO-HB,HB-M243
+398,LL Mountain Handlebars,20.0,Mountain ,2013-07-01,,CO-HB,HB-M243
+399,ML Mountain Handlebars,25.0,Mountain ,2012-07-01,2008-12-27,CO-HB,HB-M763
+400,ML Mountain Handlebars,27.0,Mountain ,2013-07-01,,CO-HB,HB-M763
+401,HL Mountain Handlebars,49.0,Mountain ,2012-07-01,2008-12-27,CO-HB,HB-M918
+402,HL Mountain Handlebars,53.0,Mountain ,2013-07-01,,CO-HB,HB-M918
+403,LL Road Handlebars,18.0,Road ,2012-07-01,2008-12-27,CO-HB,HB-R504
+404,LL Road Handlebars,20.0,Road ,2013-07-01,,CO-HB,HB-R504
+405,ML Road Handlebars,25.0,Road ,2012-07-01,2008-12-27,CO-HB,HB-R720
+406,ML Road Handlebars,27.0,Road ,2013-07-01,,CO-HB,HB-R720
+407,HL Road Handlebars,49.0,Road ,2012-07-01,2008-12-27,CO-HB,HB-R956
+408,HL Road Handlebars,53.0,Road ,2013-07-01,,CO-HB,HB-R956
+409,ML Mountain Frame - Black- 38,186.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M63B-38
+410,LL Mountain Front Wheel,27.0,Mountain ,2012-07-01,2008-12-27,CO-WH,FW-M423
+411,ML Mountain Front Wheel,93.0,Mountain ,2012-07-01,2008-12-27,CO-WH,FW-M762
+412,HL Mountain Front Wheel,133.0,Mountain ,2012-07-01,2008-12-27,CO-WH,FW-M928
+413,LL Road Front Wheel,38.0,Road ,2012-07-01,2008-12-27,CO-WH,FW-R623
+414,ML Road Front Wheel,110.0,Road ,2012-07-01,2008-12-27,CO-WH,FW-R762
+415,HL Road Front Wheel,147.0,Road ,2012-07-01,2008-12-27,CO-WH,FW-R820
+416,Touring Front Wheel,97.0,Touring ,2012-07-01,2008-12-27,CO-WH,FW-T905
+417,ML Road Frame-W - Yellow- 38,300.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R72Y-38
+418,ML Road Frame-W - Yellow- 38,361.0,Road ,2013-07-01,,CO-RF,FR-R72Y-38
+419,LL Mountain Rear Wheel,39.0,Mountain ,2012-07-01,2008-12-27,CO-WH,RW-M423
+420,ML Mountain Rear Wheel,105.0,Mountain ,2012-07-01,2008-12-27,CO-WH,RW-M762
+421,HL Mountain Rear Wheel,145.0,Mountain ,2012-07-01,2008-12-27,CO-WH,RW-M928
+422,LL Road Rear Wheel,50.0,Road ,2012-07-01,2008-12-27,CO-WH,RW-R623
+423,ML Road Rear Wheel,122.0,Road ,2012-07-01,2008-12-27,CO-WH,RW-R762
+424,HL Road Rear Wheel,159.0,Road ,2012-07-01,2008-12-27,CO-WH,RW-R820
+425,Touring Rear Wheel,109.0,Touring ,2012-07-01,2008-12-27,CO-WH,RW-T905
+426,ML Mountain Frame - Black- 40,186.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M63B-40
+427,ML Mountain Frame - Black- 44,186.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M63B-44
+428,ML Mountain Frame - Black- 48,186.0,Mountain ,2012-07-01,2008-12-27,CO-MF,FR-M63B-48
+429,ML Road Frame-W - Yellow- 40,300.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R72Y-40
+430,ML Road Frame-W - Yellow- 40,361.0,Road ,2013-07-01,,CO-RF,FR-R72Y-40
+431,ML Road Frame-W - Yellow- 42,300.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R72Y-42
+432,ML Road Frame-W - Yellow- 42,361.0,Road ,2013-07-01,,CO-RF,FR-R72Y-42
+433,ML Road Frame-W - Yellow- 44,300.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R72Y-44
+434,ML Road Frame-W - Yellow- 44,361.0,Road ,2013-07-01,,CO-RF,FR-R72Y-44
+435,ML Road Frame-W - Yellow- 48,300.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R72Y-48
+436,ML Road Frame-W - Yellow- 48,361.0,Road ,2013-07-01,,CO-RF,FR-R72Y-48
+437,HL Road Frame - Black- 62,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92B-62
+438,HL Road Frame - Black- 62,869.0,Road ,2013-07-01,,CO-RF,FR-R92B-62
+439,HL Road Frame - Black- 44,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92B-44
+440,HL Road Frame - Black- 44,869.0,Road ,2013-07-01,,CO-RF,FR-R92B-44
+441,HL Road Frame - Black- 48,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92B-48
+442,HL Road Frame - Black- 48,869.0,Road ,2013-07-01,,CO-RF,FR-R92B-48
+443,HL Road Frame - Black- 52,722.0,Road ,2012-07-01,2008-12-27,CO-RF,FR-R92B-52
+444,HL Road Frame - Black- 52,869.0,Road ,2013-07-01,,CO-RF,FR-R92B-52
+445,Men's Sports Shorts- S,25.0,OtherSales ,2012-07-01,2008-12-27,CL-SH,SH-M897-S
+446,Touring-Panniers- Large,52.0,Touring ,2012-07-01,2008-12-27,AC-PA,PA-T100
+447,Cable Lock,10.0,OtherSales ,2012-07-01,2008-12-27,AC-LO,LO-C100
+448,Minipump,8.0,OtherSales ,2012-07-01,2008-12-27,AC-PU,PU-0452
+449,Mountain Pump,10.0,Mountain ,2012-07-01,2008-12-27,AC-PU,PU-M044
+450,Taillights - Battery-Powered,6.0,Road ,2012-07-01,2008-12-27,AC-LI,LT-T990
+451,Headlights - Dual-Beam,14.0,Road ,2012-07-01,2008-12-27,AC-LI,LT-H902
+452,Headlights - Weatherproof,19.0,Road ,2012-07-01,2008-12-27,AC-LI,LT-H903
+453,Men's Sports Shorts- M,25.0,OtherSales ,2012-07-01,2008-12-27,CL-SH,SH-M897-M
+454,Men's Sports Shorts- L,25.0,OtherSales ,2012-07-01,2008-12-27,CL-SH,SH-M897-L
+455,Men's Sports Shorts- XL,25.0,OtherSales ,2012-07-01,2008-12-27,CL-SH,SH-M897-X
+456,Women's Tights- S,31.0,OtherSales ,2012-07-01,2008-12-27,CL-TI,TG-W091-S
+457,Women's Tights- M,31.0,OtherSales ,2012-07-01,2008-12-27,CL-TI,TG-W091-M
+458,Women's Tights- L,31.0,OtherSales ,2012-07-01,2008-12-27,CL-TI,TG-W091-L
+459,Men's Bib-Shorts- S,37.0,OtherSales ,2012-07-01,2008-12-27,CL-BS,SB-M891-S
+460,Men's Bib-Shorts- M,37.0,OtherSales ,2012-07-01,2008-12-27,CL-BS,SB-M891-M
+461,Men's Bib-Shorts- L,37.0,OtherSales ,2012-07-01,2008-12-27,CL-BS,SB-M891-L
+462,Half-Finger Gloves- S,10.0,OtherSales ,2012-07-01,2008-12-27,CL-GL,GL-H102-S
+463,Half-Finger Gloves- S,9.0,OtherSales ,2013-07-01,,CL-GL,GL-H102-S
+464,Half-Finger Gloves- M,10.0,OtherSales ,2012-07-01,2008-12-27,CL-GL,GL-H102-M
+465,Half-Finger Gloves- M,9.0,OtherSales ,2013-07-01,,CL-GL,GL-H102-M
+466,Half-Finger Gloves- L,10.0,OtherSales ,2012-07-01,2008-12-27,CL-GL,GL-H102-L
+467,Half-Finger Gloves- L,9.0,OtherSales ,2013-07-01,,CL-GL,GL-H102-L
+468,Full-Finger Gloves- S,16.0,Mountain ,2012-07-01,2008-12-27,CL-GL,GL-F110-S
+469,Full-Finger Gloves- M,16.0,Mountain ,2012-07-01,2008-12-27,CL-GL,GL-F110-M
+470,Full-Finger Gloves- L,16.0,Mountain ,2012-07-01,2008-12-27,CL-GL,GL-F110-L
+471,Classic Vest- S,24.0,OtherSales ,2013-07-01,,CL-VE,VE-C304-S
+472,Classic Vest- M,24.0,OtherSales ,2013-07-01,,CL-VE,VE-C304-M
+473,Classic Vest- L,24.0,OtherSales ,2013-07-01,,CL-VE,VE-C304-L
+474,Women's Mountain Shorts- S,26.0,Mountain ,2013-07-01,,CL-SH,SH-W890-S
+475,Women's Mountain Shorts- M,26.0,Mountain ,2013-07-01,,CL-SH,SH-W890-M
+476,Women's Mountain Shorts- L,26.0,Mountain ,2013-07-01,,CL-SH,SH-W890-L
+477,Water Bottle - 30 oz.,2.0,OtherSales ,2013-07-01,,AC-BC,WB-H098
+478,Mountain Bottle Cage,4.0,Mountain ,2013-07-01,,AC-BC,BC-M005
+479,Road Bottle Cage,3.0,Road ,2013-07-01,,AC-BC,BC-R205
+480,Patch Kit/8 Patches,1.0,OtherSales ,2013-07-01,,AC-TT,PK-7098
+481,Racing Socks- M,3.0,Road ,2013-07-01,,CL-SO,SO-R809-M
+482,Racing Socks- L,3.0,Road ,2013-07-01,,CL-SO,SO-R809-L
+483,Hitch Rack - 4-Bike,45.0,OtherSales ,2013-07-01,,AC-BR,RA-H123
+484,Bike Wash - Dissolver,3.0,OtherSales ,2013-07-01,,AC-CL,CL-9009
+485,Fender Set - Mountain,8.0,Mountain ,2013-07-01,,AC-FE,FE-6654
+486,All-Purpose Bike Stand,59.0,Mountain ,2013-07-01,,AC-BS,ST-1401
+487,Hydration Pack - 70 oz.,21.0,OtherSales ,2013-07-01,,AC-HP,HY-1023-70
+488,Short-Sleeve Classic Jersey- S,42.0,OtherSales ,2013-07-01,,CL-JE,SJ-0194-S
+489,Short-Sleeve Classic Jersey- M,42.0,OtherSales ,2013-07-01,,CL-JE,SJ-0194-M
+490,Short-Sleeve Classic Jersey- L,42.0,OtherSales ,2013-07-01,,CL-JE,SJ-0194-L
+491,Short-Sleeve Classic Jersey- XL,42.0,OtherSales ,2013-07-01,,CL-JE,SJ-0194-X
+492,HL Touring Frame - Yellow- 60,602.0,Touring ,2013-07-01,,CO-TF,FR-T98Y-60
+493,LL Touring Frame - Yellow- 62,200.0,Touring ,2013-07-01,,CO-TF,FR-T67Y-62
+494,HL Touring Frame - Yellow- 46,602.0,Touring ,2013-07-01,,CO-TF,FR-T98Y-46
+495,HL Touring Frame - Yellow- 50,602.0,Touring ,2013-07-01,,CO-TF,FR-T98Y-50
+496,HL Touring Frame - Yellow- 54,602.0,Touring ,2013-07-01,,CO-TF,FR-T98Y-54
+497,HL Touring Frame - Blue- 46,602.0,Touring ,2013-07-01,,CO-TF,FR-T98U-46
+498,HL Touring Frame - Blue- 50,602.0,Touring ,2013-07-01,,CO-TF,FR-T98U-50
+499,HL Touring Frame - Blue- 54,602.0,Touring ,2013-07-01,,CO-TF,FR-T98U-54
+500,HL Touring Frame - Blue- 60,602.0,Touring ,2013-07-01,,CO-TF,FR-T98U-60
+501,Rear Derailleur,54.0,N/A,2013-07-01,,CO-DE,RD-2308
+502,LL Touring Frame - Blue- 50,200.0,Touring ,2013-07-01,,CO-TF,FR-T67U-50
+503,LL Touring Frame - Blue- 54,200.0,Touring ,2013-07-01,,CO-TF,FR-T67U-54
+504,LL Touring Frame - Blue- 58,200.0,Touring ,2013-07-01,,CO-TF,FR-T67U-58
+505,LL Touring Frame - Blue- 62,200.0,Touring ,2013-07-01,,CO-TF,FR-T67U-62
+506,LL Touring Frame - Yellow- 44,200.0,Touring ,2013-07-01,,CO-TF,FR-T67Y-44
+507,LL Touring Frame - Yellow- 50,200.0,Touring ,2013-07-01,,CO-TF,FR-T67Y-50
+508,LL Touring Frame - Yellow- 54,200.0,Touring ,2013-07-01,,CO-TF,FR-T67Y-54
+509,LL Touring Frame - Yellow- 58,200.0,Touring ,2013-07-01,,CO-TF,FR-T67Y-58
+510,LL Touring Frame - Blue- 44,200.0,Touring ,2013-07-01,,CO-TF,FR-T67U-44
+511,ML Mountain Frame-W - Silver- 40,199.0,Mountain ,2013-07-01,,CO-MF,FR-M63S-40
+512,ML Mountain Frame-W - Silver- 42,199.0,Mountain ,2013-07-01,,CO-MF,FR-M63S-42
+513,ML Mountain Frame-W - Silver- 46,199.0,Mountain ,2013-07-01,,CO-MF,FR-M63S-46
+514,Rear Brakes,47.0,N/A,2013-07-01,,CO-BR,RB-9231
+515,LL Mountain Seat/Saddle,12.0,Mountain ,2013-07-01,,CO-SA,SE-M236
+516,ML Mountain Seat/Saddle,17.0,Mountain ,2013-07-01,,CO-SA,SE-M798
+517,HL Mountain Seat/Saddle,23.0,Mountain ,2013-07-01,,CO-SA,SE-M940
+518,LL Road Seat/Saddle,12.0,Road ,2013-07-01,,CO-SA,SE-R581
+519,ML Road Seat/Saddle,17.0,Touring ,2013-07-01,,CO-SA,SE-R908
+520,HL Road Seat/Saddle,23.0,Road ,2013-07-01,,CO-SA,SE-R995
+521,LL Touring Seat/Saddle,12.0,Touring ,2013-07-01,,CO-SA,SE-T312
+522,ML Touring Seat/Saddle,17.0,Touring ,2013-07-01,,CO-SA,SE-T762
+523,HL Touring Seat/Saddle,23.0,Touring ,2013-07-01,,CO-SA,SE-T924
+524,LL Mountain Frame - Silver- 42,145.0,Mountain ,2013-07-01,,CO-MF,FR-M21S-42
+525,LL Mountain Frame - Silver- 44,145.0,Mountain ,2013-07-01,,CO-MF,FR-M21S-44
+526,LL Mountain Frame - Silver- 48,145.0,Mountain ,2013-07-01,,CO-MF,FR-M21S-48
+527,LL Mountain Frame - Silver- 52,145.0,Mountain ,2013-07-01,,CO-MF,FR-M21S-52
+528,Mountain Tire Tube,2.0,Mountain ,2013-07-01,,AC-TT,TT-M928
+529,Road Tire Tube,1.0,Road ,2013-07-01,,AC-TT,TT-R982
+530,Touring Tire Tube,2.0,Touring ,2013-07-01,,AC-TT,TT-T092
+531,LL Mountain Frame - Black- 42,137.0,Mountain ,2013-07-01,,CO-MF,FR-M21B-42
+532,LL Mountain Frame - Black- 44,137.0,Mountain ,2013-07-01,,CO-MF,FR-M21B-44
+533,LL Mountain Frame - Black- 48,137.0,Mountain ,2013-07-01,,CO-MF,FR-M21B-48
+534,LL Mountain Frame - Black- 52,137.0,Mountain ,2013-07-01,,CO-MF,FR-M21B-52
+535,LL Mountain Tire,9.0,Mountain ,2013-07-01,,AC-TT,TI-M267
+536,ML Mountain Tire,11.0,Mountain ,2013-07-01,,AC-TT,TI-M602
+537,HL Mountain Tire,13.0,Mountain ,2013-07-01,,AC-TT,TI-M823
+538,LL Road Tire,8.0,Road ,2013-07-01,,AC-TT,TI-R092
+539,ML Road Tire,9.0,Road ,2013-07-01,,AC-TT,TI-R628
+540,HL Road Tire,12.0,Road ,2013-07-01,,AC-TT,TI-R982
+541,Touring Tire,11.0,Touring ,2013-07-01,,AC-TT,TI-T723
+542,LL Mountain Pedal,18.0,Mountain ,2013-07-01,,CO-PE,PD-M282
+543,ML Mountain Pedal,28.0,Mountain ,2013-07-01,,CO-PE,PD-M340
+544,HL Mountain Pedal,36.0,Mountain ,2013-07-01,,CO-PE,PD-M562
+545,LL Road Pedal,18.0,Road ,2013-07-01,,CO-PE,PD-R347
+546,ML Road Pedal,28.0,Road ,2013-07-01,,CO-PE,PD-R563
+547,HL Road Pedal,36.0,Road ,2013-07-01,,CO-PE,PD-R853
+548,Touring Pedal,36.0,Touring ,2013-07-01,,CO-PE,PD-T852
+549,ML Mountain Frame-W - Silver- 38,199.0,Mountain ,2013-07-01,,CO-MF,FR-M63S-38
+550,LL Mountain Frame - Black- 40,137.0,Mountain ,2013-07-01,,CO-MF,FR-M21B-40
+551,LL Mountain Frame - Silver- 40,145.0,Mountain ,2013-07-01,,CO-MF,FR-M21S-40
+552,Front Derailleur,41.0,N/A,2013-07-01,,CO-DE,FD-2342
+553,LL Touring Handlebars,20.0,Touring ,2013-07-01,,CO-HB,HB-T721
+554,HL Touring Handlebars,41.0,Touring ,2013-07-01,,CO-HB,HB-T928
+555,Front Brakes,47.0,N/A,2013-07-01,,CO-BR,FB-9873
+556,LL Crankset,78.0,N/A,2013-07-01,,CO-CS,CS-4759
+557,ML Crankset,114.0,N/A,2013-07-01,,CO-CS,CS-6583
+558,HL Crankset,180.0,N/A,2013-07-01,,CO-CS,CS-9183
+559,Chain,9.0,N/A,2013-07-01,,CO-CH,CH-0234
+560,Touring-2000 Blue- 60,755.0,Touring ,2013-07-01,,BI-TB,BK-T44U-60
+561,Touring-1000 Yellow- 46,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79Y-46
+562,Touring-1000 Yellow- 50,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79Y-50
+563,Touring-1000 Yellow- 54,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79Y-54
+564,Touring-1000 Yellow- 60,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79Y-60
+565,Touring-3000 Blue- 54,461.0,Touring ,2013-07-01,,BI-TB,BK-T18U-54
+566,Touring-3000 Blue- 58,461.0,Touring ,2013-07-01,,BI-TB,BK-T18U-58
+567,Touring-3000 Blue- 62,461.0,Touring ,2013-07-01,,BI-TB,BK-T18U-62
+568,Touring-3000 Yellow- 44,461.0,Touring ,2013-07-01,,BI-TB,BK-T18Y-44
+569,Touring-3000 Yellow- 50,461.0,Touring ,2013-07-01,,BI-TB,BK-T18Y-50
+570,Touring-3000 Yellow- 54,461.0,Touring ,2013-07-01,,BI-TB,BK-T18Y-54
+571,Touring-3000 Yellow- 58,461.0,Touring ,2013-07-01,,BI-TB,BK-T18Y-58
+572,Touring-3000 Yellow- 62,461.0,Touring ,2013-07-01,,BI-TB,BK-T18Y-62
+573,Touring-1000 Blue- 46,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79U-46
+574,Touring-1000 Blue- 50,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79U-50
+575,Touring-1000 Blue- 54,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79U-54
+576,Touring-1000 Blue- 60,1482.0,Touring ,2013-07-01,,BI-TB,BK-T79U-60
+577,Touring-2000 Blue- 46,755.0,Touring ,2013-07-01,,BI-TB,BK-T44U-46
+578,Touring-2000 Blue- 50,755.0,Touring ,2013-07-01,,BI-TB,BK-T44U-50
+579,Touring-2000 Blue- 54,755.0,Touring ,2013-07-01,,BI-TB,BK-T44U-54
+580,Road-350-W Yellow- 40,1083.0,Road ,2013-07-01,,BI-RB,BK-R79Y-40
+581,Road-350-W Yellow- 42,1083.0,Road ,2013-07-01,,BI-RB,BK-R79Y-42
+582,Road-350-W Yellow- 44,1083.0,Road ,2013-07-01,,BI-RB,BK-R79Y-44
+583,Road-350-W Yellow- 48,1083.0,Road ,2013-07-01,,BI-RB,BK-R79Y-48
+584,Road-750 Black- 58,344.0,Road ,2013-07-01,,BI-RB,BK-R19B-58
+585,Touring-3000 Blue- 44,461.0,Touring ,2013-07-01,,BI-TB,BK-T18U-44
+586,Touring-3000 Blue- 50,461.0,Touring ,2013-07-01,,BI-TB,BK-T18U-50
+587,Mountain-400-W Silver- 38,420.0,Mountain ,2013-07-01,,BI-MB,BK-M38S-38
+588,Mountain-400-W Silver- 40,420.0,Mountain ,2013-07-01,,BI-MB,BK-M38S-40
+589,Mountain-400-W Silver- 42,420.0,Mountain ,2013-07-01,,BI-MB,BK-M38S-42
+590,Mountain-400-W Silver- 46,420.0,Mountain ,2013-07-01,,BI-MB,BK-M38S-46
+591,Mountain-500 Silver- 40,308.0,Mountain ,2013-07-01,,BI-MB,BK-M18S-40
+592,Mountain-500 Silver- 42,308.0,Mountain ,2013-07-01,,BI-MB,BK-M18S-42
+593,Mountain-500 Silver- 44,308.0,Mountain ,2013-07-01,,BI-MB,BK-M18S-44
+594,Mountain-500 Silver- 48,308.0,Mountain ,2013-07-01,,BI-MB,BK-M18S-48
+595,Mountain-500 Silver- 52,308.0,Mountain ,2013-07-01,,BI-MB,BK-M18S-52
+596,Mountain-500 Black- 40,295.0,Mountain ,2013-07-01,,BI-MB,BK-M18B-40
+597,Mountain-500 Black- 42,295.0,Mountain ,2013-07-01,,BI-MB,BK-M18B-42
+598,Mountain-500 Black- 44,295.0,Mountain ,2013-07-01,,BI-MB,BK-M18B-44
+599,Mountain-500 Black- 48,295.0,Mountain ,2013-07-01,,BI-MB,BK-M18B-48
+600,Mountain-500 Black- 52,295.0,Mountain ,2013-07-01,,BI-MB,BK-M18B-52
+601,LL Bottom Bracket,24.0,N/A,2013-07-01,,CO-BB,BB-7421
+602,ML Bottom Bracket,45.0,N/A,2013-07-01,,CO-BB,BB-8107
+603,HL Bottom Bracket,54.0,N/A,2013-07-01,,CO-BB,BB-9108
+604,Road-750 Black- 44,344.0,Road ,2013-07-01,,BI-RB,BK-R19B-44
+605,Road-750 Black- 48,344.0,Road ,2013-07-01,,BI-RB,BK-R19B-48
+606,Road-750 Black- 52,344.0,Road ,2013-07-01,,BI-RB,BK-R19B-52
